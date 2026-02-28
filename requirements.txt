@@ -1,0 +1,9 @@
+docling>=2.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+Pillow>=10.0.0
+pypdfium2>=4.0.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+sentence-transformers>=2.2.0   # pour l'étape 3 (alignement)
+torch>=2.0.0                    # requis par sentence-transformers
